@@ -1,0 +1,19 @@
+
+ESTIMATION OF THE LOG-LIKELIHOOD _______________________________________________
+
+                                                            (is)
+-2 x log-likelihood                       (OFV) :       13979.47
+Akaike Information Criteria               (AIC) :       13999.47
+Corrected Bayesian Information Criteria  (BICc) :       14026.03
+Bayesian Information Criteria             (BIC) :       13990.46
+
+Elapsed time                          (seconds) :          24.03
+CPU time                              (seconds) :         240.00
+MonteCarlo size (is):    10000 (Fixed number of iterations)
+
+
+[Importance Sampling] Standard error        : 0.189
+                      Sampling distribution : T-distribution with 5 degrees of freedom
+
+ _______________________________________________________________________________
+

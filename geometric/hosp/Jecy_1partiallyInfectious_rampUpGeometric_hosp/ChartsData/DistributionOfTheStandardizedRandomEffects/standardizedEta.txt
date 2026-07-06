@@ -1,0 +1,4 @@
+ID,standEta_alpha_mean,standEta_alpha_mode,standEta_D_mean,standEta_D_mode,standEta_C_mean,standEta_C_mode,standEta_B_mean,standEta_B_mode,standEta_Time0_mean,standEta_Time0_mode,filter
+1,0.553064,-0.00486321,-1.10236,-1.02137,-0.194238,-0.16476,0.0657398,0.00302939,0.297743,0.175701,0
+2,1.37228,1.093,1.27016,1.26057,1.17737,0.978453,0.154189,0.11705,0.752405,0.317303,0
+3,0.257048,0.24821,-0.160122,-0.142881,0.505776,0.210373,-0.0719157,-0.219156,-1.07631,-1.07671,0

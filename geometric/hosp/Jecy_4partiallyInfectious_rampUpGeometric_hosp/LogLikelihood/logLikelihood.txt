@@ -1,0 +1,6 @@
+criteria,linearization
+OFV,13960.039122
+AIC,13980.039122
+BIC,13971.025245
+BICc,14006.597737
+standardError,

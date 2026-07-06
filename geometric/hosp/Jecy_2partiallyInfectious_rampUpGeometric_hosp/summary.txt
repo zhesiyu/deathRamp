@@ -1,0 +1,136 @@
+********************************************************************************
+*            Jecy_2partiallyInfectious_rampUpGeometric_hosp.mlxtran            *
+*            April 17, 2026 at 00:40:11                                        *
+*            Monolix version : 2024R1                                          *
+********************************************************************************
+
+
+ESTIMATION OF THE POPULATION PARAMETERS ________________________________________
+
+Fixed Effects ----------------------------     se_sa    rse(%)   P2.5_sa  P97.5_sa
+alpha_pop    :                    4.93e-05
+D_pop        :                       0.322    0.0412      12.8     0.251     0.412
+E_pop        :                           5
+C_pop        :                          10
+B_pop        :                    8.33e+03  2.67e+04       320       876  7.91e+04
+ECLIPSE0_pop :                       1e-07
+BUD0_pop     :                       0.033
+ep_pop       :                       0.001
+Time0_pop    :                        13.5      4.59      33.9     0.125        14
+
+Standard Deviation of the Random Effects -
+omega_alpha  :                        4.35      3.88      89.3      1.22      15.5
+omega_D      :                       0.206    0.0879      42.6    0.0976     0.436
+omega_C      :                         2.5      10.1       403     0.223      27.9
+omega_B      :                       0.157     0.668       425    0.0136      1.82
+omega_Time0  :                        5.08      3.47      68.3      1.74      14.8
+
+Error Model Parameters -------------------
+a            :                    5.71e-05     0.136  2.38e+05  2.42e-07    0.0135
+b            :                       0.269    0.0245      9.09     0.226     0.322
+
+Elapsed time (seconds):  1.5e+02
+CPU time     (seconds):  5.2e+02
+Exploratory phase iterations:      231 (Autostop)
+Smoothing phase iterations:        153 (Manual stop)
+
+ _______________________________________________________________________________
+
+
+
+ESTIMATION OF THE INDIVIDUAL PARAMETERS ________________________________________
+
+
+Estimation of the individual parameters by Conditional Distribution ------------
+                     min            Q1        median            Q3           max  shrinkage(%)
+alpha    :      0.000123         0.119         0.474         0.928          1.08          41.3
+D        :         0.254         0.268          0.31         0.392          0.42         -23.2
+E        :             5             5             5             5             5           nan
+C        :          8.27          9.39          12.7          13.8          14.1            41
+B        :      8.32e+03      8.35e+03      8.47e+03      8.48e+03      8.49e+03          93.9
+ECLIPSE0 :         1e-07         1e-07         1e-07         1e-07         1e-07           nan
+BUD0     :         0.033         0.033         0.033         0.033         0.033           nan
+ep       :         0.001         0.001         0.001         0.001         0.001           nan
+Time0    :          1.38          4.18          12.6          13.6          13.9         -2.57
+
+Elapsed time (seconds):  2.1e+02
+CPU time     (seconds):  6.6e+02
+Iterations:      360 (Autostop)
+
+ -------------------------------------------------------------------------------
+
+
+Estimation of the individual parameters by Conditional Mode --------------------
+                     min            Q1        median            Q3           max  shrinkage(%)
+alpha    :      4.87e-05      6.63e-05      0.000119       0.00382       0.00505          43.4
+D        :         0.258         0.271         0.311         0.392         0.419           -19
+E        :             5             5             5             5             5           nan
+C        :          9.89          10.4          11.9          13.6          14.2            54
+B        :      8.05e+03      8.12e+03      8.33e+03      8.36e+03      8.37e+03          86.8
+ECLIPSE0 :         1e-07         1e-07         1e-07         1e-07         1e-07           nan
+BUD0     :         0.033         0.033         0.033         0.033         0.033           nan
+ep       :         0.001         0.001         0.001         0.001         0.001           nan
+Time0    :          1.35          4.39          13.5          13.9            14          17.4
+
+Elapsed time (seconds):     0.91
+CPU time     (seconds):        1
+
+ -------------------------------------------------------------------------------
+
+ _______________________________________________________________________________
+
+
+
+ESTIMATION OF THE FISHER INFORMATION MATRIX ____________________________________
+
+
+Estimation of the Fisher information matrix by Stochastic Approximation --------
+
+Correlation Matrix :
+      D_pop         1
+      B_pop   0.25411         1
+  Time0_pop -0.060937  -0.16595         1
+omega_alpha  -0.14093  -0.44778  0.014685         1
+    omega_D  -0.07009  -0.20384  0.015487  0.085075         1
+    omega_C   0.22737   0.95042  -0.12331  -0.39242  -0.21699         1
+    omega_B   0.25289   0.94894  -0.15438   -0.4424  -0.18804   0.90425         1
+omega_Time0  -0.03265 -0.060318   0.51875 0.0025961 -0.018012 -0.012091 -0.052102         1
+          a   0.25047   0.65024  -0.13753  -0.32281  -0.16187   0.58417   0.64817 -0.066342         1
+          b  -0.25396  -0.67443   0.14179   0.33419   0.16672  -0.60575  -0.67238  0.067878  -0.98975         1
+
+                               min       max   max/min
+Eigen values           :    0.0096       4.5   4.6e+02
+
+Elapsed time (seconds):       70
+CPU time     (seconds):  3.1e+02
+Iterations:      194 (Autostop)
+
+ -------------------------------------------------------------------------------
+
+ _______________________________________________________________________________
+
+
+
+ESTIMATION OF THE LOG-LIKELIHOOD _______________________________________________
+
+                                                            (is)
+-2 x log-likelihood                       (OFV) :       13980.25
+Akaike Information Criteria               (AIC) :       14000.25
+Corrected Bayesian Information Criteria  (BICc) :       14026.81
+Bayesian Information Criteria             (BIC) :       13991.24
+
+Elapsed time                          (seconds) :          17.21
+CPU time                              (seconds) :          34.00
+MonteCarlo size (is):    10000 (Fixed number of iterations)
+
+
+[Importance Sampling] Standard error        : 0.166
+                      Sampling distribution : T-distribution with 5 degrees of freedom
+
+ _______________________________________________________________________________
+
+DATASET INFORMATION
+Number of individuals: 3
+Number of observations (9): 3689
+Number of doses: 0
+
