@@ -1,7 +1,7 @@
 <DATAFILE>
 
 [FILEINFO]
-file={path='../../../ViralLoadMonolix_Hosp_4eclipse_delCens.csv'}
+file={path='../../../../../ViralLoadMonolix_Hosp_4eclipse_delCens.csv'}
 delimiter = comma
 header={EMPTY, ID, Time, Y, YType, Censor}
 
@@ -15,12 +15,12 @@ Censor = {use=censored}
 <MODEL>
 
 [INDIVIDUAL]
-input = {B_pop, omega_B, BUD0_pop, C_pop, E_pop, Time0_pop, omega_Time0, alpha_pop, omega_alpha, ep_pop, ECLIPSE0_pop, omega_C, D_pop, omega_D}
+input = {B_pop, omega_B, BUD0_pop, C_pop, E_pop, Time0_pop, omega_Time0, alpha_pop, omega_alpha, ep_pop, ECLIPSE0_pop, D_pop, omega_D}
 
 DEFINITION:
 B = {distribution=logNormal, typical=B_pop, sd=omega_B}
 BUD0 = {distribution=logNormal, typical=BUD0_pop, no-variability}
-C = {distribution=logitNormal, min=1, max=15, typical=C_pop, sd=omega_C}
+C = {distribution=logitNormal, max=40, typical=C_pop, no-variability}
 E = {distribution=logNormal, typical=E_pop, no-variability}
 Time0 = {distribution=logitNormal, min=0.001, max=14, typical=Time0_pop, sd=omega_Time0}
 alpha = {distribution=logNormal, typical=alpha_pop, sd=omega_alpha}
@@ -31,7 +31,7 @@ D = {distribution=logNormal, typical=D_pop, sd=omega_D}
 [LONGITUDINAL]
 input = {a, b}
 
-file = '../../../Jecy_4PartiallyInfectious_arithmetic.txt'
+file = '../../../../Jecy_4PartiallyInfectious_arithmetic.txt'
 
 DEFINITION:
 y9 = {distribution=normal, prediction=S, errorModel=combined1(a, b)}
@@ -54,7 +54,6 @@ b = {value=0.2698357, method=MLE}
 c = {value=1, method=FIXED}
 ep_pop = {value=0.001, method=FIXED}
 omega_B = {value=0.2453941, method=MLE}
-omega_C = {value=1.9545219, method=MLE}
 omega_D = {value=0.2117181, method=MLE}
 omega_Time0 = {value=5.4603176, method=MLE}
 omega_alpha = {value=4.2319979, method=MLE}
@@ -73,6 +72,7 @@ plots = {indfits = {selected = true}, parameterdistribution = {selected = true},
 
 [SETTINGS]
 GLOBAL:
+seed = 42
 exportpath = '../../'
 
 POPULATION:

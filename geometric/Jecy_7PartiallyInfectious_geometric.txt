@@ -24,14 +24,14 @@ n=7
 p=1
 
 meth = 1/(n+1)
-p_2 = 1*p*meth
-p_3 = 2*p*meth
-p_4 = 3*p*meth
-p_5 = 4*p*meth
-p_6 = 5*p*meth
-p_7 = 6*p*meth
-p_8 = 7*p*meth
-p_9 = 8*p*meth
+p_2 = 1*meth
+p_3 = 2*meth
+p_4 = 3*meth
+p_5 = 4*meth
+p_6 = 5*meth
+p_7 = 6*meth
+p_8 = 7*meth
+p_9 = 8*meth
 
 ;death rates here (geometric ramp-up):
 methd = 1/(n)
@@ -54,8 +54,8 @@ ddt_y7 = (n+1)*E*y6 - (d_7 + (n+1)*E)*y7
 ddt_y8 = (n+1)*E*y7 - (d_8 + (n+1)*E)*y8
 ddt_yB = (n+1)*E*y8 - D*yB
 
-ddt_F = (1-ep)*B*(p_2*y2 + p_3*y3 + p_4*y4 + p_5*y5 + p_6*y6 + p_7*y7 + p_8*y8 + p_9*yB) - C*F
-ddt_v = ep*B*(p_2*y2 + p_3*y3 + p_4*y4 + p_5*y5 + p_6*y6 + p_7*y7 + p_8*y8 + p_9*yB) - alpha*yT*v - C*v
+ddt_F = (1-ep)*(B^p_2*y2 + B^p_3*y3 + B^p_4*y4 + B^p_5*y5 + B^p_6*y6 + B^p_7*y7 + B^p_8*y8 + B^p_9*yB) - C*F
+ddt_v = ep*(B^p_2*y2 + B^p_3*y3 + B^p_4*y4 + B^p_5*y5 + B^p_6*y6 + B^p_7*y7 + B^p_8*y8 + B^p_9*yB) - alpha*yT*v - C*v
 
 S = max(log10(v + F + 1),-5)
 

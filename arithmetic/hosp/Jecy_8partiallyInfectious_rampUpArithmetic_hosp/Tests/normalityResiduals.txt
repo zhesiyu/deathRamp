@@ -1,4 +1,4 @@
 residuals,statistics,p-value,test
-IWRES_y9,0.98959,1.14196e-15,Shapiro-Wilk
-PWRES_y9,0.99097,1.46848e-14,Shapiro-Wilk
-NPDE_y9,0.974722,<2.2e-16,Shapiro-Wilk
+IWRES_y9,0.98968,1.48064e-15,Shapiro-Wilk
+PWRES_y9,0.99075,9.04331e-15,Shapiro-Wilk
+NPDE_y9,0.983535,<2.2e-16,Shapiro-Wilk

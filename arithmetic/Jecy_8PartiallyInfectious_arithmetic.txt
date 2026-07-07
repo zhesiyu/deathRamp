@@ -73,7 +73,7 @@ ddt_yB = (n+1)*E*y91 - D*yB
 
 ddt_F = (1-ep)*B*(p_2*y2 + p_3*y3 + p_4*y4 + p_5*y5 + p_6*y6 + p_7*y7 + p_8*y8+ p_9*y91 +p_10*yB ) - C*F
 ;ddt_F = (1-ep)*B*(yB) - C*F
-ddt_v = ep*B*(p_2*y2 + p_3*y3 + p_4*y4 + + p_5*y5 + p_6*y6 + p_7*y7 + p_8*y8 + p_9*y91 +p_10*yB  ) - alpha*yT*v - C*v
+ddt_v = ep*B*(p_2*y2 + p_3*y3 + p_4*y4 + p_5*y5 + p_6*y6 + p_7*y7 + p_8*y8 + p_9*y91 +p_10*yB  ) - alpha*yT*v - C*v
 ;ddt_v = ep*B*(yB) - alpha*yT*v - C*v
 
 S = max(log10(v + F + 1),-5)

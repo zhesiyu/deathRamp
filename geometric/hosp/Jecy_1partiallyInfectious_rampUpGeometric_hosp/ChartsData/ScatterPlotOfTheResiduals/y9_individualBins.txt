@@ -1,7 +1,0 @@
-bins_values,split
-2.4879,All
-4.61763,All
-5.52219,All
-6.32981,All
-7.09223,All
-7.81943,All

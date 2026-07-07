@@ -1,0 +1,132 @@
+********************************************************************************
+*          Jecy_7partiallyInfectious_rampUpArithmetic_nonHosp.mlxtran          *
+*          July 06, 2026 at 15:54:51                                           *
+*          Monolix version : 2024R1                                            *
+********************************************************************************
+
+
+ESTIMATION OF THE POPULATION PARAMETERS ________________________________________
+
+Fixed Effects ----------------------------     se_sa    rse(%)   P2.5_sa  P97.5_sa
+alpha_pop    :                    4.93e-05
+D_pop        :                         1.2      0.58      48.3     0.525      2.75
+E_pop        :                           5
+C_pop        :                          10
+B_pop        :                    1.33e+04  4.21e+03      31.7  7.43e+03  2.38e+04
+ECLIPSE0_pop :                       1e-07
+BUD0_pop     :                       0.033
+ep_pop       :                       0.001
+Time0_pop    :                          14      1.36      9.73      10.5        14
+
+Standard Deviation of the Random Effects -
+omega_D      :                       0.733     0.294      40.2     0.359      1.49
+omega_B      :                        0.44     0.223      50.6     0.187      1.04
+omega_Time0  :                        1.35      3.98       294     0.152      12.1
+
+Error Model Parameters -------------------
+a            :                        1.02    0.0736      7.23     0.885      1.17
+b            :                       0.114    0.0192      16.9    0.0824     0.158
+
+Elapsed time (seconds):       73
+CPU time     (seconds):  2.7e+02
+Exploratory phase iterations:      242 (Autostop)
+Smoothing phase iterations:        200 (Stopped at the maximum number of iterations)
+
+ _______________________________________________________________________________
+
+
+
+ESTIMATION OF THE INDIVIDUAL PARAMETERS ________________________________________
+
+
+Estimation of the individual parameters by Conditional Distribution ------------
+                     min            Q1        median            Q3           max  shrinkage(%)
+alpha    :      4.93e-05      4.93e-05      4.93e-05      4.93e-05      4.93e-05           nan
+D        :          0.65         0.681           1.6          2.79           3.1         -12.1
+E        :             5             5             5             5             5           nan
+C        :            10            10            10            10            10           nan
+B        :      1.07e+04       1.1e+04      1.25e+04      1.98e+04       2.6e+04          5.74
+ECLIPSE0 :         1e-07         1e-07         1e-07         1e-07         1e-07           nan
+BUD0     :         0.033         0.033         0.033         0.033         0.033           nan
+ep       :         0.001         0.001         0.001         0.001         0.001           nan
+Time0    :            14            14            14            14            14          98.4
+
+Elapsed time (seconds):       25
+CPU time     (seconds):  1.1e+02
+Iterations:      167 (Autostop)
+
+ -------------------------------------------------------------------------------
+
+
+Estimation of the individual parameters by Conditional Mode --------------------
+                     min            Q1        median            Q3           max  shrinkage(%)
+alpha    :      4.93e-05      4.93e-05      4.93e-05      4.93e-05      4.93e-05           nan
+D        :         0.611          0.63          1.81          3.21          3.45         -28.4
+E        :             5             5             5             5             5           nan
+C        :            10            10            10            10            10           nan
+B        :      8.07e+03      1.06e+04      1.37e+04      1.92e+04      2.41e+04         -1.89
+ECLIPSE0 :         1e-07         1e-07         1e-07         1e-07         1e-07           nan
+BUD0     :         0.033         0.033         0.033         0.033         0.033           nan
+ep       :         0.001         0.001         0.001         0.001         0.001           nan
+Time0    :            14            14            14            14            14          99.8
+
+Elapsed time (seconds):     0.25
+CPU time     (seconds):        0
+
+ -------------------------------------------------------------------------------
+
+ _______________________________________________________________________________
+
+
+
+ESTIMATION OF THE FISHER INFORMATION MATRIX ____________________________________
+
+
+Estimation of the Fisher information matrix by Stochastic Approximation --------
+
+Correlation Matrix :
+      D_pop         1
+      B_pop   0.22464         1
+  Time0_pop  0.074485 0.0070073         1
+    omega_D    0.1544   0.32907  0.063318         1
+    omega_B  -0.10946 -0.065714  -0.15631   -0.1272         1
+omega_Time0    0.1041     0.118   0.28387    0.1199  -0.19314         1
+          a   0.11195   0.16008  0.044567   0.13852  -0.12896  0.069404         1
+          b  -0.13399  -0.18419  -0.04995  -0.16366   0.13677 -0.073064  -0.90548         1
+
+                               min       max   max/min
+Eigen values           :     0.094       2.2        24
+
+Elapsed time (seconds):       26
+CPU time     (seconds):       95
+Iterations:      126 (Autostop)
+
+ -------------------------------------------------------------------------------
+
+ _______________________________________________________________________________
+
+
+
+ESTIMATION OF THE LOG-LIKELIHOOD _______________________________________________
+
+                                                            (is)
+-2 x log-likelihood                       (OFV) :        3929.93
+Akaike Information Criteria               (AIC) :        3945.93
+Corrected Bayesian Information Criteria  (BICc) :        3969.04
+Bayesian Information Criteria             (BIC) :        3941.02
+
+Elapsed time                          (seconds) :           1.71
+CPU time                              (seconds) :           4.00
+MonteCarlo size (is):     1000 (Fixed number of iterations)
+
+
+[Importance Sampling] Standard error        : 0.709
+                      Sampling distribution : T-distribution with 5 degrees of freedom
+
+ _______________________________________________________________________________
+
+DATASET INFORMATION
+Number of individuals: 4
+Number of observations (10): 1086
+Number of doses: 0
+

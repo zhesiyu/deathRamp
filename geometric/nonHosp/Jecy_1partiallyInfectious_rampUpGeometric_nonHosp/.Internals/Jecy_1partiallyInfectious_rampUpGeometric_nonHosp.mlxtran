@@ -1,25 +1,26 @@
 <DATAFILE>
 
 [FILEINFO]
-file={path='../../../../Sameneh_TEAIV/ViralLoadMonolix_Ke_censored.csv'}
+file={path='../../../../../../ViralLoadMonolix_Ke_censored.csv'}
 delimiter = comma
 header={EMPTY, ID, Time, Y, YType, Censor}
 
 [CONTENT]
 ID = {use=identifier}
 Time = {use=time}
-Y = {use=observation, type=continuous}
+Y = {use=observation, yname='10', type=continuous}
+YType = {use=observationtype}
 Censor = {use=censored}
 
 <MODEL>
 
 [INDIVIDUAL]
-input = {B_pop, omega_B, BUD0_pop, C_pop, D_pop, omega_D, E_pop, Time0_pop, omega_Time0, alpha_pop, ep_pop, ECLIPSE0_pop, omega_C, omega_alpha}
+input = {B_pop, omega_B, BUD0_pop, C_pop, D_pop, omega_D, E_pop, Time0_pop, omega_Time0, alpha_pop, ep_pop, ECLIPSE0_pop, omega_alpha}
 
 DEFINITION:
 B = {distribution=logNormal, typical=B_pop, sd=omega_B}
 BUD0 = {distribution=logNormal, typical=BUD0_pop, no-variability}
-C = {distribution=logitNormal, min=1, max=40, typical=C_pop, sd=omega_C}
+C = {distribution=logitNormal, max=40, typical=C_pop, no-variability}
 D = {distribution=logNormal, typical=D_pop, sd=omega_D}
 E = {distribution=logNormal, typical=E_pop, no-variability}
 Time0 = {distribution=logitNormal, min=0.001, max=14, typical=Time0_pop, sd=omega_Time0}
@@ -33,30 +34,29 @@ input = {a, b}
 file = '../../../Jecy_1PartiallyInfectious_geometric.txt'
 
 DEFINITION:
-y9 = {distribution=normal, prediction=S, errorModel=combined1(a, b)}
+y10_ = {distribution=normal, prediction=S, errorModel=combined1(a, b)}
 
 <FIT>
-data = 'Y'
-model = y9
+data = '10'
+model = y10_
 
 <PARAMETER>
 BUD0_pop = {value=0.033, method=FIXED}
-B_pop = {value=16000, method=MLE}
+B_pop = {value=6975.5576, method=MLE}
 C_pop = {value=10, method=FIXED}
-D_pop = {value=0.78856, method=MLE}
+D_pop = {value=0.9722777, method=MLE}
 ECLIPSE0_pop = {value=0.0000001, method=FIXED}
 E_pop = {value=5, method=FIXED}
-Time0_pop = {value=11.940328, method=MLE}
-a = {value=0.9765674, method=MLE}
+Time0_pop = {value=11.580191, method=MLE}
+a = {value=1.3970829, method=MLE}
 alpha_pop = {value=0.0000493, method=FIXED}
-b = {value=0.1282279, method=MLE}
+b = {value=0.000000000000001, method=MLE}
 c = {value=1, method=FIXED}
 ep_pop = {value=0.001, method=FIXED}
-omega_B = {value=0.5418468, method=MLE}
-omega_C = {value=1, method=MLE}
-omega_D = {value=0.2429707, method=MLE}
-omega_Time0 = {value=2.2347108, method=MLE}
-omega_alpha = {value=1, method=MLE}
+omega_B = {value=0.0000005772119, method=MLE}
+omega_D = {value=0.5498083, method=MLE}
+omega_Time0 = {value=3.2349897, method=MLE}
+omega_alpha = {value=12.667961, method=MLE}
 
 <MONOLIX>
 
@@ -68,16 +68,21 @@ logLikelihood(method = ImportanceSampling)
 
 [PLOTS]
 run = true
-plots = {indfits = {selected = true}, parameterdistribution = {selected = true}, obspred = {selected = true}, covariancemodeldiagnosis = {selected = true}, covariatemodeldiagnosis = {selected = true}, vpc = {selected = true}, npc = {selected = true}, residualsscatter = {selected = true}, residualsdistribution = {selected = true}, randomeffects = {selected = true}, blq = {selected = true}, predictiondistribution = {selected = true}, likelihoodcontribution = {selected = true}, categorizedoutput = {selected = true}, saemresults = {selected = true}, condmeanresults = {selected = true}, fisher = {selected = true}, likelihoodresults = {selected = true}}
+plots = {indfits = {selected = true}, parameterdistribution = {selected = true}, obspred = {selected = true}, covariancemodeldiagnosis = {selected = true}, covariatemodeldiagnosis = {selected = true}, vpc = {selected = true}, residualsscatter = {selected = true}, residualsdistribution = {selected = true}, randomeffects = {selected = true}, saemresults = {selected = true}}
 
 [SETTINGS]
 GLOBAL:
+seed = 42
 exportpath = '../'
 
 POPULATION:
-exploratoryiterations = 400
+exploratoryiterations = 700
 simulatedannealingiterations = 400
 
 LL:
 fixedsimulations = 1000
+
+INDIVIDUAL:
+enablemaxiterations = yes
+maxiterations = 200
 

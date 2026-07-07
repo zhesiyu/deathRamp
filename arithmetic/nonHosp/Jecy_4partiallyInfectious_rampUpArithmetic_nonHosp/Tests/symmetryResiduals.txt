@@ -1,0 +1,4 @@
+residuals,statistics,p-value,test
+IWRES_y10,0.699462,0.484263,Symmetry
+PWRES_y10,1.91495,0.0554986,Symmetry
+NPDE_y10,0.499872,0.617165,Symmetry

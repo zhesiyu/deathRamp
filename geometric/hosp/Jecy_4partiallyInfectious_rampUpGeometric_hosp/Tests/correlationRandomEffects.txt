@@ -1,11 +1,7 @@
 eta1,eta2,coeff,statistics,p-value
-eta_alpha,eta_D,0,0.284324,0.802896
-eta_alpha,eta_C,0,0.579137,0.621034
-eta_alpha,eta_B,0,2.25648,0.152663
-eta_alpha,eta_Time0,0,1.03897,0.407942
-eta_D,eta_C,0,1.31369,0.319411
-eta_D,eta_B,0,0.446993,0.698624
-eta_D,eta_Time0,0,0.0672714,0.952486
-eta_C,eta_B,0,1.30511,0.32181
-eta_C,eta_Time0,0,-0.865489,0.478002
-eta_B,eta_Time0,0,0.108482,0.923516
+eta_alpha,eta_D,0,0.430553,0.708751
+eta_alpha,eta_B,0,0.0891427,0.937091
+eta_alpha,eta_Time0,0,0.48993,0.672654
+eta_D,eta_B,0,1.80485,0.21286
+eta_D,eta_Time0,0,1.13985,0.372462
+eta_B,eta_Time0,0,0.993032,0.425341

@@ -23,11 +23,11 @@ p_3 = 2*meth
 
 ;death rates here (geometric ramp-up):
 methd = 1/(n)
-;d_2 = D^(1*methd)
+d_2 = D^(1*methd)
 
 ddt_yT = -(alpha*yT*v)
 ddt_yE = alpha*yT*v - ((n+1)*E)*yE
-ddt_y2 = (n+1)*E*yE - (D + (n+1)*E)*y2
+ddt_y2 = (n+1)*E*yE - (d_2 + (n+1)*E)*y2
 ddt_yB = (n+1)*E*y2 - D*yB
 
 ddt_F = (1-ep)*(B^p_2*y2 + B^p_3*yB) - C*F

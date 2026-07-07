@@ -1,0 +1,4 @@
+eta1,eta2,coeff,statistics,p-value
+eta_D,eta_B,0,-0.457187,0.678612
+eta_D,eta_Time0,0,0.384758,0.726072
+eta_B,eta_Time0,0,-0.11391,0.916504
