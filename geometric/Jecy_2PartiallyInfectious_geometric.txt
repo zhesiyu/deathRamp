@@ -24,7 +24,7 @@ p_3 = 2*meth
 p_4 = 3*meth
 
 ;death rates here (geometric ramp-up):
-methd = 1/(n)
+methd = 1/(n+1)
 d_2 = D^(1*methd)
 d_3 = D^(2*methd)
 

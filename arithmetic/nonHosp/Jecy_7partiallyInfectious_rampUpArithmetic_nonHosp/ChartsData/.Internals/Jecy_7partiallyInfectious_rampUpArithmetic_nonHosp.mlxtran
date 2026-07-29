@@ -15,7 +15,7 @@ Censor = {use=censored}
 <MODEL>
 
 [INDIVIDUAL]
-input = {B_pop, omega_B, BUD0_pop, C_pop, E_pop, Time0_pop, omega_Time0, alpha_pop, ep_pop, ECLIPSE0_pop, D_pop, omega_D}
+input = {B_pop, omega_B, BUD0_pop, C_pop, E_pop, Time0_pop, omega_Time0, alpha_pop, ep_pop, ECLIPSE0_pop, D_pop, omega_D, omega_alpha}
 
 DEFINITION:
 B = {distribution=logNormal, typical=B_pop, sd=omega_B}
@@ -23,7 +23,7 @@ BUD0 = {distribution=logNormal, typical=BUD0_pop, no-variability}
 C = {distribution=logitNormal, max=40, typical=C_pop, no-variability}
 E = {distribution=logNormal, typical=E_pop, no-variability}
 Time0 = {distribution=logitNormal, min=0.001, max=14, typical=Time0_pop, sd=omega_Time0}
-alpha = {distribution=logNormal, typical=alpha_pop, no-variability}
+alpha = {distribution=logNormal, typical=alpha_pop, sd=omega_alpha}
 ep = {distribution=logNormal, typical=ep_pop, no-variability}
 ECLIPSE0 = {distribution=logNormal, typical=ECLIPSE0_pop, no-variability}
 D = {distribution=logNormal, typical=D_pop, sd=omega_D}
@@ -42,20 +42,21 @@ model = y10
 
 <PARAMETER>
 BUD0_pop = {value=0.033, method=FIXED}
-B_pop = {value=9135.897000000001, method=MLE}
+B_pop = {value=8000, method=MLE}
 C_pop = {value=10, method=FIXED}
-D_pop = {value=0.9519424, method=MLE}
+D_pop = {value=1, method=MLE}
 ECLIPSE0_pop = {value=0.0000001, method=FIXED}
 E_pop = {value=5, method=FIXED}
-Time0_pop = {value=9.1750737, method=MLE}
-a = {value=1.386283, method=MLE}
+Time0_pop = {value=1, method=MLE}
+a = {value=1.0245924, method=MLE}
 alpha_pop = {value=0.0000493, method=FIXED}
-b = {value=0.000000000000001, method=MLE}
+b = {value=0.1122214, method=MLE}
 c = {value=1, method=FIXED}
 ep_pop = {value=0.001, method=FIXED}
-omega_B = {value=0.03483951, method=MLE}
-omega_D = {value=0.5690731, method=MLE}
-omega_Time0 = {value=5.6454455, method=MLE}
+omega_B = {value=0.4802494, method=MLE}
+omega_D = {value=0.774004, method=MLE}
+omega_Time0 = {value=2.5477695, method=MLE}
+omega_alpha = {value=1, method=MLE}
 
 <MONOLIX>
 

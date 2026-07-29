@@ -22,27 +22,23 @@ F_0 = 0
 
 ; we note that for here, the Ai and E are the same, where the number of yi actually includes E as 1
 ; this is a relic from previous work; might be changed in the future
-n=8
+n=7
 p=1
 
 meth = 1/(n+1)
 p_2 = p*meth
-;d^(1/(n-1))
 p_3 = 2*p*meth
-;d^(2/(n-1))
 p_4 = 3*p*meth
-;d^(3/(n-1))
 p_5 = 4*p*meth
-;d^(4/(n-1))
 p_6 = 5*p*meth
 p_7 = 6*p*meth
 p_8 = 7*p*meth
-p_9 = 8*p*meth
+
 ;In-host bottleneck Model from "Effects of transmission bottlenecks on the diversity of influenza a virus"
 
 ;death rates here:
 
-methd = 1/(n)
+methd = 1/(n+1)
 d_2 = D*methd
 d_3 = 2*D*methd
 d_4 = 3*D*methd
@@ -50,7 +46,7 @@ d_5 = 4*D*methd
 d_6 = 5*D*methd
 d_7 = 6*D*methd
 d_8 = 7*D*methd
-d_9 = 8*D*methd
+
 
 ddt_yT = -(alpha*yT*v)
 ; E does not have natural death rate
@@ -61,15 +57,14 @@ ddt_y4 = (n+1)*E*y3 - ( d_4+ (n+1)*E)*y4
 ddt_y5 = (n+1)*E*y4 - ( d_5+ (n+1)*E)*y5
 ddt_y6 = (n+1)*E*y5 - ( d_6+ (n+1)*E)*y6
 ddt_y7 = (n+1)*E*y6 - ( d_7+ (n+1)*E)*y7
-ddt_y8 = (n+1)*E*y7 - ( d_8+ (n+1)*E)*y8
-ddt_yB = (n+1)*E*y8 - D*yB
+ddt_yB = (n+1)*E*y7 - D*yB
 
 ; F - the noninfectious virus
 ; v - infectious
 
-ddt_F = (1-ep)*B*(p_2*y2 + p_3*y3 + p_4*y4 + p_5*y5 + p_6*y6 + p_7*y7 + p_8*y8 +p_9*yB ) - C*F
+ddt_F = (1-ep)*B*(p_2*y2 + p_3*y3 + p_4*y4 + p_5*y5 + p_6*y6 + p_7*y7 + p_8*yB ) - C*F
 ;ddt_F = (1-ep)*B*(yB) - C*F
-ddt_v = ep*B*(p_2*y2 + p_3*y3 + p_4*y4 + p_5*y5 + p_6*y6 + p_7*y7 + p_8*y8 +p_9*yB ) - alpha*yT*v - C*v
+ddt_v = ep*B*(p_2*y2 + p_3*y3 + p_4*y4 + p_5*y5 + p_6*y6 + p_7*y7 +p_8*yB ) - alpha*yT*v - C*v
 ;ddt_v = ep*B*(yB) - alpha*yT*v - C*v
 
 S = max(log10(v + F + 1),-5)

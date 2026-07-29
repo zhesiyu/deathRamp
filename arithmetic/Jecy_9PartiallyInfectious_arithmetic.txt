@@ -18,14 +18,14 @@ y6_0 = 0
 y7_0 = 0
 y8_0 = 0
 y91_0 = 0
-y10_0 = 0
+
 yB_0 = BUD0 ; French cohort sets this to 1/30
 v_0 = 0
 F_0 = 0
 
 ; we note that for here, the Ai and E are the same, where the number of yi actually includes E as 1
 ; this is a relic from previous work; might be changed in the future
-n=10
+n=9
 p=1
 
 meth = 1/(n+1)
@@ -42,12 +42,12 @@ p_7 = 6*p*meth
 p_8 = 7*p*meth
 p_9 = 8*p*meth
 p_10 = 9*p*meth
-p_11 = 10*p*meth
+
 ;In-host bottleneck Model from "Effects of transmission bottlenecks on the diversity of influenza a virus"
 
 ;death rates here:
 
-methd = 1/(n)
+methd = 1/(n+1)
 d_2 = D*methd
 d_3 = 2*D*methd
 d_4 = 3*D*methd
@@ -56,7 +56,7 @@ d_6 = 5*D*methd
 d_7 = 6*D*methd
 d_8 = 7*D*methd
 d_9 = 8*D*methd
-d_10 = 9*D*methd
+
 
 ddt_yT = -(alpha*yT*v)
 ; E does not have natural death rate
@@ -69,15 +69,14 @@ ddt_y6 = (n+1)*E*y5 - ( d_6+ (n+1)*E)*y6
 ddt_y7 = (n+1)*E*y6 - ( d_7+ (n+1)*E)*y7
 ddt_y8 = (n+1)*E*y7 - ( d_8+ (n+1)*E)*y8
 ddt_y91 = (n+1)*E*y8 - ( d_9+ (n+1)*E)*y91
-ddt_y10 = (n+1)*E*y91 - ( d_10+ (n+1)*E)*y10
-ddt_yB = (n+1)*E*y10 - D*yB
+ddt_yB = (n+1)*E*y91 - D*yB
 
 ; F - the noninfectious virus
 ; v - infectious
 
-ddt_F = (1-ep)*B*(p_2*y2 + p_3*y3 + p_4*y4 + p_5*y5 + p_6*y6 + p_7*y7 + p_8*y8+ p_9*y91 + p_10*y10 + p_11*yB ) - C*F
+ddt_F = (1-ep)*B*(p_2*y2 + p_3*y3 + p_4*y4 + p_5*y5 + p_6*y6 + p_7*y7 + p_8*y8+ p_9*y91 + p_10*yB ) - C*F
 ;ddt_F = (1-ep)*B*(yB) - C*F
-ddt_v = ep*B*(p_2*y2 + p_3*y3 + p_4*y4 + p_5*y5 + p_6*y6 + p_7*y7 + p_8*y8 + p_9*y91 + p_10*y10 + p_11*yB  ) - alpha*yT*v - C*v
+ddt_v = ep*B*(p_2*y2 + p_3*y3 + p_4*y4 + p_5*y5 + p_6*y6 + p_7*y7 + p_8*y8 + p_9*y91 + p_10*yB  ) - alpha*yT*v - C*v
 ;ddt_v = ep*B*(yB) - alpha*yT*v - C*v
 
 S = max(log10(v + F + 1),-5)

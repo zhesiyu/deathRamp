@@ -24,7 +24,7 @@ p_4 = 3*p*meth
 p_5 = 4*p*meth
 
 ;death rates here:
-methd = 1/n
+methd = 1/(n+1)
 d_2 = D*methd
 d_3 = 2*D*methd
 d_4 = 3*D*methd

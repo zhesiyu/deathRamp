@@ -1,0 +1,10 @@
+parameters,shrinkage_mode,shrinkage_mean,shrinkage_condDist
+alpha,39.2119,35.9931,30.3034
+D,-13.7873,-20.3737,-7.62729
+E,nan,nan,nan
+C,nan,nan,nan
+B,70.6452,71.7126,8.76718
+ECLIPSE0,nan,nan,nan
+BUD0,nan,nan,nan
+ep,nan,nan,nan
+Time0,15.2933,-4.18181,-3.95071

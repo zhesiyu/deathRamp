@@ -36,7 +36,7 @@ p_9 = 8*meth
 p_10 = 9*meth
 
 ;death rates here (geometric ramp-up):
-methd = 1/(n)
+methd = 1/(n+1)
 d_2 = D^(1*methd)
 d_3 = D^(2*methd)
 d_4 = D^(3*methd)
@@ -55,11 +55,11 @@ ddt_y5 = (n+1)*E*y4 - (d_5 + (n+1)*E)*y5
 ddt_y6 = (n+1)*E*y5 - (d_6 + (n+1)*E)*y6
 ddt_y7 = (n+1)*E*y6 - (d_7 + (n+1)*E)*y7
 ddt_y8 = (n+1)*E*y7 - (d_8 + (n+1)*E)*y8
-ddt_y9 = (n+1)*E*y8 - (d_9 + (n+1)*E)*y9
+ddt_y91 = (n+1)*E*y8 - (d_9 + (n+1)*E)*y91
 ddt_yB = (n+1)*E*y9 - D*yB
 
-ddt_F = (1-ep)*(B^p_2*y2 + B^p_3*y3 + B^p_4*y4 + B^p_5*y5 + B^p_6*y6 + B^p_7*y7 + B^p_8*y8 + B^p_9*y9 + B^p_10*yB) - C*F
-ddt_v = ep*(B^p_2*y2 + B^p_3*y3 + B^p_4*y4 + B^p_5*y5 + B^p_6*y6 + B^p_7*y7 + B^p_8*y8 + B^p_9*y9 + B^p_10*yB) - alpha*yT*v - C*v
+ddt_F = (1-ep)*(B^p_2*y2 + B^p_3*y3 + B^p_4*y4 + B^p_5*y5 + B^p_6*y6 + B^p_7*y7 + B^p_8*y8 + B^p_9*y91 + B^p_10*yB) - C*F
+ddt_v = ep*(B^p_2*y2 + B^p_3*y3 + B^p_4*y4 + B^p_5*y5 + B^p_6*y6 + B^p_7*y7 + B^p_8*y8 + B^p_9*y91 + B^p_10*yB) - alpha*yT*v - C*v
 
 S = max(log10(v + F + 1),-5)
 

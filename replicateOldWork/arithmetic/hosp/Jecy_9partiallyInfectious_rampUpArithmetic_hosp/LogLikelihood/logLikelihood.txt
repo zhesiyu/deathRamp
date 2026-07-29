@@ -1,0 +1,6 @@
+criteria,importanceSampling
+OFV,13980.339068
+AIC,13996.339068
+BIC,13989.127966
+BICc,14017.585960
+standardError,0.213358

@@ -27,7 +27,7 @@ F_0 = 0
 
 ; we note that for here, the Ai and E are the same, where the number of yi actually includes E as 1
 ; this is a relic from previous work; might be changed in the future
-n=10
+n=1
 p=1
 
 meth = 1/(n+1)
@@ -41,7 +41,7 @@ p_3 = 2*p*meth
 
 ;death rates here:
 
-methd = 1/(n)
+methd = 1/(n+1)
 d_2 = D*methd
 
 

@@ -49,13 +49,13 @@ ECLIPSE0_pop = {value=0.0000001, method=FIXED}
 E_pop = {value=5, method=FIXED}
 Time0_pop = {value=1, method=MLE}
 alpha_pop = {value=0.0000493, method=FIXED}
-b = {value=0.2695965, method=MLE}
+b = {value=0.2693531, method=MLE}
 c = {value=1, method=FIXED}
 ep_pop = {value=0.001, method=FIXED}
-omega_B = {value=0.2707168, method=MLE}
-omega_D = {value=0.2052539, method=MLE}
-omega_Time0 = {value=5.2086043, method=MLE}
-omega_alpha = {value=5.087295, method=MLE}
+omega_B = {value=0.07492469, method=MLE}
+omega_D = {value=0.2312755, method=MLE}
+omega_Time0 = {value=5.1655085, method=MLE}
+omega_alpha = {value=2.9487641, method=MLE}
 
 <MONOLIX>
 

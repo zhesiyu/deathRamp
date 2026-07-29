@@ -1,0 +1,5 @@
+eta,statistics,p-value
+eta_alpha,0.91959,0.755312
+eta_D,0.782367,0.0982912
+eta_B,0.898096,0.10536
+eta_Time0,0.969338,0.95913

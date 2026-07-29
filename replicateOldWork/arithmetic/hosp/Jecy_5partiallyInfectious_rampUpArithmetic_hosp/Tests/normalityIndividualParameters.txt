@@ -1,0 +1,5 @@
+parameter,statistics,p-value,test
+alpha,0.881004,0.463319,Shapiro-Wilk
+D,0.9847,0.968037,Shapiro-Wilk
+B,0.905909,0.351086,Shapiro-Wilk
+Time0,0.911883,0.630876,Shapiro-Wilk

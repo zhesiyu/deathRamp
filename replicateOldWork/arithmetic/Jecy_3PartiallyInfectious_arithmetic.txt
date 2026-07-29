@@ -1,0 +1,44 @@
+[LONGITUDINAL]
+input = {alpha,D,E,C,B,ECLIPSE0,BUD0,ep, Time0}
+
+EQUATION:
+odeType = stiff
+
+;initial conditions
+t0 = -Time0
+yT_0 = 1.33e5
+yE_0 = ECLIPSE0
+y2_0 = 0
+y3_0 = 0
+yB_0 = BUD0
+v_0 = 0
+F_0 = 0
+
+n=3
+p=1
+
+meth = 1/(n+1)
+p_2 = p*meth
+p_3 = 2*p*meth
+p_4 = 3*p*meth
+p_5 = 4*p*meth
+
+;death rates here:
+methd = 1/(n+1)ß
+d_2 = D*methd
+d_3 = 2*D*methd
+d_4 = 3*D*methd
+
+ddt_yT = -(alpha*yT*v)
+ddt_yE = alpha*yT*v - ((n+1)*E)*yE
+ddt_y2 = (n+1)*E*yE - (d_2 + (n+1)*E)*y2
+ddt_y3 = (n+1)*E*y2 - (d_3 + (n+1)*E)*y3
+ddt_yB = (n+1)*E*y3 - D*yB
+
+ddt_F = (1-ep)*B*(p_2*y2 + p_3*y3 + p_4*yB) - C*F
+ddt_v = ep*B*(p_2*y2 + p_3*y3 + p_4*yB) - alpha*yT*v - C*v
+
+S = max(log10(v + F + 1), -5)
+
+OUTPUT:
+output = {S}

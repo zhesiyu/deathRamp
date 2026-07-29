@@ -42,21 +42,21 @@ model = y9
 
 <PARAMETER>
 BUD0_pop = {value=0.033, method=FIXED}
-B_pop = {value=7367.3568, method=MLE}
+B_pop = {value=8000, method=MLE}
 C_pop = {value=10, method=FIXED}
-D_pop = {value=0.3201766, method=MLE}
+D_pop = {value=1, method=MLE}
 ECLIPSE0_pop = {value=0.0000001, method=FIXED}
 E_pop = {value=5, method=FIXED}
-Time0_pop = {value=13.696168, method=MLE}
-a = {value=0.000000000000001, method=MLE}
+Time0_pop = {value=1, method=MLE}
+a = {value=0.0001484235, method=MLE}
 alpha_pop = {value=0.0000493, method=FIXED}
-b = {value=0.2698357, method=MLE}
+b = {value=0.2695011, method=MLE}
 c = {value=1, method=FIXED}
 ep_pop = {value=0.001, method=FIXED}
-omega_B = {value=0.2453941, method=MLE}
-omega_D = {value=0.2117181, method=MLE}
-omega_Time0 = {value=5.4603176, method=MLE}
-omega_alpha = {value=4.2319979, method=MLE}
+omega_B = {value=0.05473183, method=MLE}
+omega_D = {value=0.2279529, method=MLE}
+omega_Time0 = {value=5.1746516, method=MLE}
+omega_alpha = {value=3.1242279, method=MLE}
 
 <MONOLIX>
 

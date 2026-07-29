@@ -30,7 +30,7 @@ p_6 = 5*meth
 p_7 = 6*meth
 
 ;death rates here (geometric ramp-up):
-methd = 1/(n)
+methd = 1/(n+1)
 d_2 = D^(1*methd)
 d_3 = D^(2*methd)
 d_4 = D^(3*methd)

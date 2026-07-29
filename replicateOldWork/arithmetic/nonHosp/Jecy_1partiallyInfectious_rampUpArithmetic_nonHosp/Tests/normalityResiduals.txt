@@ -1,0 +1,4 @@
+residuals,statistics,p-value,test
+IWRES_y10,0.992382,3.13001e-05,Shapiro-Wilk
+PWRES_y10,0.98557,6.97903e-09,Shapiro-Wilk
+NPDE_y10,0.994203,0.00032739,Shapiro-Wilk

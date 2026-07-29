@@ -44,18 +44,18 @@ model = y9
 BUD0_pop = {value=0.033, method=FIXED}
 B_pop = {value=8000, method=MLE}
 C_pop = {value=10, method=FIXED}
-D_pop = {value=0.3204926, method=MLE}
+D_pop = {value=1, method=MLE}
 ECLIPSE0_pop = {value=0.0000001, method=FIXED}
 E_pop = {value=5, method=FIXED}
-Time0_pop = {value=13.98472, method=MLE}
+Time0_pop = {value=1, method=MLE}
 alpha_pop = {value=0.0000493, method=FIXED}
-b = {value=0.2697592, method=MLE}
+b = {value=0.2698537, method=MLE}
 c = {value=1, method=FIXED}
 ep_pop = {value=0.001, method=FIXED}
-omega_B = {value=0.2217856, method=MLE}
-omega_D = {value=0.2112289, method=MLE}
-omega_Time0 = {value=8.5124613, method=MLE}
-omega_alpha = {value=3.7490753, method=MLE}
+omega_B = {value=0.03622698, method=MLE}
+omega_D = {value=0.2286109, method=MLE}
+omega_Time0 = {value=4.778567, method=MLE}
+omega_alpha = {value=3.0318025, method=MLE}
 
 <MONOLIX>
 
