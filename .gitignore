@@ -1,0 +1,21 @@
+# Core macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon files that can be added to folders
+Icon\r
+
+# Thumbnails and system indexes
+._*
+.Spotlight-V100
+.Trashes
+
+# Files created on remote network shares or external drives
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+CLAUDE.md
