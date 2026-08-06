@@ -1,0 +1,44 @@
+********************************************************************************
+*                         multistart_run02.mlxtran                             *
+*                         August 04, 2026 at 11:55:52                          *
+*                         Monolix version : 2024R1                             *
+********************************************************************************
+
+
+ESTIMATION OF THE POPULATION PARAMETERS ________________________________________
+
+Fixed Effects ----------------------------
+alpha_pop    :                    4.93e-05
+D_pop        :                       0.322
+E_pop        :                           5
+C_pop        :                          10
+B_pop        :                    7.97e+03
+ECLIPSE0_pop :                       1e-07
+BUD0_pop     :                       0.033
+ep_pop       :                       0.001
+Time0_pop    :                        13.3
+
+Standard Deviation of the Random Effects -
+omega_alpha  :                        3.22
+omega_D      :                       0.231
+omega_B      :                      0.0601
+omega_Time0  :                        4.66
+
+Error Model Parameters -------------------
+b            :                        0.27
+
+Elapsed time (seconds):  1.7e+02
+CPU time     (seconds):  7.4e+02
+Exploratory phase iterations:      370 (Autostop)
+Smoothing phase iterations:        136 (Autostop)
+
+ _______________________________________________________________________________
+
+
+
+
+DATASET INFORMATION
+Number of individuals: 3
+Number of observations (9): 3689
+Number of doses: 0
+

@@ -1,0 +1,46 @@
+Loading required package: RJSONIO
+
+--- Run 1/10: B0=19882.5, D0=0.1300 ---
+[INFO] Results have been successfully loaded
+
+--- Run 2/10: B0=10373.0, D0=0.0224 ---
+[INFO] Results have been successfully loaded
+
+--- Run 3/10: B0=2481.0, D0=0.8402 ---
+[INFO] Results have been successfully loaded
+
+--- Run 4/10: B0=3824.1, D0=0.3449 ---
+[INFO] Results have been successfully loaded
+
+--- Run 5/10: B0=7165.4, D0=0.5387 ---
+[INFO] Results have been successfully loaded
+
+--- Run 6/10: B0=17267.7, D0=0.2674 ---
+[INFO] Results have been successfully loaded
+
+--- Run 7/10: B0=15488.4, D0=0.6224 ---
+[INFO] Results have been successfully loaded
+
+--- Run 8/10: B0=12489.3, D0=0.4722 ---
+[INFO] Results have been successfully loaded
+
+--- Run 9/10: B0=8829.6, D0=0.9117 ---
+[INFO] Results have been successfully loaded
+
+--- Run 10/10: B0=14102.7, D0=0.7437 ---
+[INFO] Results have been successfully loaded
+   run        B0         D0  B_final   D_final Time0_final status
+1    1 19882.469 0.13000211 8462.377 0.3229011    13.20746     ok
+2    2 10373.013 0.02242995 7967.685 0.3223574    13.34738     ok
+3    3  2480.997 0.84022530 7373.100 0.3213061    13.06579     ok
+4    4  3824.103 0.34485641 7669.566 0.3223279    13.57402     ok
+5    5  7165.444 0.53869455 7954.997 0.3231637    13.52381     ok
+6    6 17267.744 0.26735702 8643.434 0.3235995    13.10756     ok
+7    7 15488.374 0.62243554 8926.877 0.3237645    13.70586     ok
+8    8 12489.272 0.47217821 8574.992 0.3243728    13.53364     ok
+9    9  8829.632 0.91168642 8264.866 0.3220306    13.61163     ok
+10  10 14102.680 0.74371617 8496.591 0.3245013    13.06474     ok
+null device 
+          1 
+
+Done. Wrote multistart_BD_results.csv and multistart_BD_plots.pdf to /Users/jecyyu/Library/CloudStorage/OneDrive-YorkUniversity/TEAIV/deathRamp/arithmetic/hosp/SensitivityAnalysis/multistart_BD 
